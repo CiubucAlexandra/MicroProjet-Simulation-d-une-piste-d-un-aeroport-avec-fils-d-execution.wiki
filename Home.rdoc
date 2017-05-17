@@ -7,10 +7,5 @@ Par exemple :
 
 Le code présente l’idée qu' un aéroplane atterrit avec un temps précis pour faire ses actions et qu'un autre aéroplane attende pour décoller ou pour atterrir jusqu’à la piste est libre de nouveau.
 
-La première présentation:
-
-https://my.visme.co/projects/dmvjynek-microprojetse
-
-La deuxième présentation:
-
+La présentation:
 https://my.visme.co/projects/dmvjynek-microprojetse
